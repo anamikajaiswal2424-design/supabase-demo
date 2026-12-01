@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /api/initiate-payment
+Disallow: /api/verify-payment
+Disallow: /cart
+Disallow: /address
+Disallow: /summary
+Disallow: /payment
+Disallow: /PaymentConfirmation
+Disallow: /thank-you
+
+# The Node server adds Sitemap: <PUBLIC_BASE_URL>/sitemap.xml dynamically.
+# Set PUBLIC_BASE_URL to the live HTTPS domain before running advertisements.

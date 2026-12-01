@@ -1,0 +1,25 @@
+HOW TO UPLOAD THE WINTERAURA WEBSITE TO GITHUB (WINDOWS)
+
+1. Download the WinterAura_Complete_Source_For_GitHub.zip file.
+2. Right-click the ZIP and choose Extract All.
+3. Open the extracted winteraura-mobile-clothing folder.
+4. Double-click PUSH_TO_GITHUB.bat.
+5. Sign in to GitHub in the browser if Git Credential Manager asks you.
+6. Wait for a message: SUCCESS! Your complete website code is on GitHub.
+
+GitHub repo:
+https://github.com/anamikajaiswal2424-design/winteraura-mobile-clothing
+
+IMPORTANT:
+- This script uploads files but does NOT deploy the website.
+- Keep real .env secrets PRIVATE. Only .env.example is included.
+- The payment verifier relies on your configured Supabase transaction importer.
+- See README.md and SITE_LAUNCH_CHECKLIST.md before accepting real payments.
+
+MANUAL COMMANDS (in Git Bash, from the extracted folder):
+git init
+git add -A
+git commit -m "Upload complete WinterAura clothing website"
+git branch -M main
+git remote add origin https://github.com/anamikajaiswal2424-design/winteraura-mobile-clothing.git
+git push -u origin main

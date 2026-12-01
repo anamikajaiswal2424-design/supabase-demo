@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 56" role="img" aria-labelledby="title desc" preserveAspectRatio="xMidYMid meet">
+  <title id="title">WinterAura</title>
+  <desc id="desc">WinterAura black mountain wordmark</desc>
+  <rect x="1" y="6" width="44" height="44" rx="11" fill="#111111"/>
+  <path d="M10.5 36.5 22.6 16l12.9 20.5M14.5 30h16.8M18.3 29.7l4.4-7.1 4.6 7.1" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(34 13)" fill="none" stroke="#ffffff" stroke-width="1.25" stroke-linecap="round">
+    <path d="M0-4v8M-4 0h8M-2.8-2.8l5.6 5.6M2.8-2.8l-5.6 5.6"/>
+  </g>
+  <text x="54" y="37" fill="#111111" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="800" letter-spacing="-.75">WinterAura</text>
+</svg>

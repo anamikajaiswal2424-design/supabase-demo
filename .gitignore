@@ -1,0 +1,10 @@
+node_modules/
+.vercel/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+public/*.html
+public/src/
+public/assets/

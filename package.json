@@ -1,0 +1,17 @@
+{
+  "name": "winteraura-mobile-shop",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "dev": "node --env-file-if-exists=.env.local --watch server.js",
+    "build": "node scripts/check-build.js",
+    "start": "node --env-file-if-exists=.env.local server.js"
+  },
+  "dependencies": {},
+  "description": "Mobile-first clothing store with authenticated payment verification and server-rendered policy routes."
+}

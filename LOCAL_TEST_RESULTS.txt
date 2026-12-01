@@ -1,0 +1,232 @@
+
+> winteraura-mobile-shop@1.1.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: SQL selects current IST day and only revalidated receipt source; frontend does not fire Meta Purchase
+ok 1 - SQL selects current IST day and only revalidated receipt source; frontend does not fire Meta Purchase
+  ---
+  duration_ms: 1.663574
+  type: 'test'
+  ...
+# Subtest: checkout requires a private Meta token and valid pixel
+ok 2 - checkout requires a private Meta token and valid pixel
+  ---
+  duration_ms: 1.855923
+  type: 'test'
+  ...
+# Subtest: no receipt means no send; late verified receipt sends once
+ok 3 - no receipt means no send; late verified receipt sends once
+  ---
+  duration_ms: 3.525149
+  type: 'test'
+  ...
+# Subtest: HTTP 500 keeps the original event ID and time on retry
+ok 4 - HTTP 500 keeps the original event ID and time on retry
+  ---
+  duration_ms: 2.442121
+  type: 'test'
+  ...
+# Subtest: invalid original payload goes to review, not Meta
+ok 5 - invalid original payload goes to review, not Meta
+  ---
+  duration_ms: 0.488107
+  type: 'test'
+  ...
+# Subtest: each anonymous customer offer lasts exactly one hour
+ok 6 - each anonymous customer offer lasts exactly one hour
+  ---
+  duration_ms: 1.290133
+  type: 'test'
+  ...
+# Subtest: offer cookie accepts only the generated anonymous token format
+ok 7 - offer cookie accepts only the generated anonymous token format
+  ---
+  duration_ms: 0.304019
+  type: 'test'
+  ...
+# Subtest: refresh keeps the same server-side offer deadline
+ok 8 - refresh keeps the same server-side offer deadline
+  ---
+  duration_ms: 0.769025
+  type: 'test'
+  ...
+# Subtest: an expired customer offer is renewed so cart savings still apply
+ok 9 - an expired customer offer is renewed so cart savings still apply
+  ---
+  duration_ms: 0.639702
+  type: 'test'
+  ...
+# Subtest: WinterAura logo and poster-style hero banner are wired into the storefront
+ok 10 - WinterAura logo and poster-style hero banner are wired into the storefront
+  ---
+  duration_ms: 1.226263
+  type: 'test'
+  ...
+# Subtest: home collections follow the reference storefront product order
+ok 11 - home collections follow the reference storefront product order
+  ---
+  duration_ms: 0.304903
+  type: 'test'
+  ...
+# Subtest: product card titles wrap fully instead of being cut off
+ok 12 - product card titles wrap fully instead of being cut off
+  ---
+  duration_ms: 0.473909
+  type: 'test'
+  ...
+# Subtest: home header centers the logo and exposes the requested navigation menu
+ok 13 - home header centers the logo and exposes the requested navigation menu
+  ---
+  duration_ms: 0.259306
+  type: 'test'
+  ...
+# Subtest: View All opens a dedicated category page instead of expanding the homepage
+ok 14 - View All opens a dedicated category page instead of expanding the homepage
+  ---
+  duration_ms: 0.317387
+  type: 'test'
+  ...
+# Subtest: cart drawer shows the active bundle terms and automatic application
+ok 15 - cart drawer shows the active bundle terms and automatic application
+  ---
+  duration_ms: 0.187658
+  type: 'test'
+  ...
+# Subtest: product page uses real catalog details without rendering fabricated activity
+ok 16 - product page uses real catalog details without rendering fabricated activity
+  ---
+  duration_ms: 0.171269
+  type: 'test'
+  ...
+# Subtest: product page follows the reference gallery and purchase layout
+ok 17 - product page follows the reference gallery and purchase layout
+  ---
+  duration_ms: 0.283762
+  type: 'test'
+  ...
+# Subtest: payment reference and receiver details are not rendered to customers
+ok 18 - payment reference and receiver details are not rendered to customers
+  ---
+  duration_ms: 0.534119
+  type: 'test'
+  ...
+# Subtest: private order reference still powers verification and payment links
+ok 19 - private order reference still powers verification and payment links
+  ---
+  duration_ms: 0.63792
+  type: 'test'
+  ...
+# Subtest: payment methods use branded logos and an animated verification state
+ok 20 - payment methods use branded logos and an animated verification state
+  ---
+  duration_ms: 0.340799
+  type: 'test'
+  ...
+# Subtest: returning from a payment app restores polling and the selected app modal
+ok 21 - returning from a payment app restores polling and the selected app modal
+  ---
+  duration_ms: 1.356065
+  type: 'test'
+  ...
+# Subtest: all methods preserve exact 5 digit comment and amount
+ok 22 - all methods preserve exact 5 digit comment and amount
+  ---
+  duration_ms: 1.39166
+  type: 'test'
+  ...
+# Subtest: verify matches unique successful imported receipt exact amount and comment
+ok 23 - verify matches unique successful imported receipt exact amount and comment
+  ---
+  duration_ms: 1.148971
+  type: 'test'
+  ...
+# Subtest: server rejects manipulated cart prices and unavailable sizes
+ok 24 - server rejects manipulated cart prices and unavailable sizes
+  ---
+  duration_ms: 1.103627
+  type: 'test'
+  ...
+# Subtest: bundle offers apply across mixed products and make the cheapest eligible items free
+ok 25 - bundle offers apply across mixed products and make the cheapest eligible items free
+  ---
+  duration_ms: 0.607393
+  type: 'test'
+  ...
+# Subtest: merchant imports provide two complete product categories
+ok 26 - merchant imports provide two complete product categories
+  ---
+  duration_ms: 2.424638
+  type: 'test'
+  ...
+# Subtest: all product prices are permanent rupee values ending in 9
+ok 27 - all product prices are permanent rupee values ending in 9
+  ---
+  duration_ms: 0.439665
+  type: 'test'
+  ...
+# Subtest: required address field and phone/pincode validated
+ok 28 - required address field and phone/pincode validated
+  ---
+  duration_ms: 0.300929
+  type: 'test'
+  ...
+# Subtest: all customer-information pages publish the supplied support details
+ok 29 - all customer-information pages publish the supplied support details
+  ---
+  duration_ms: 1.093457
+  type: 'test'
+  ...
+# Subtest: policies state the core customer terms and current data practices
+ok 30 - policies state the core customer terms and current data practices
+  ---
+  duration_ms: 0.262263
+  type: 'test'
+  ...
+# Subtest: unnecessary personal and payment-card data are not published
+ok 31 - unnecessary personal and payment-card data are not published
+  ---
+  duration_ms: 0.82861
+  type: 'test'
+  ...
+# Subtest: Node host serves mobile storefront, checkout routes and real policy pages
+ok 32 - Node host serves mobile storefront, checkout routes and real policy pages
+  ---
+  duration_ms: 98.018866
+  type: 'test'
+  ...
+# API request failed /api/verify-payment Error 
+# API request failed /api/verify-payment Error 
+# Subtest: Node host refuses unsupported API methods and large JSON
+ok 33 - Node host refuses unsupported API methods and large JSON
+  ---
+  duration_ms: 25.18309
+  type: 'test'
+  ...
+# Subtest: server adapter sends secret in apikey, not bearer for sb_secret keys
+ok 34 - server adapter sends secret in apikey, not bearer for sb_secret keys
+  ---
+  duration_ms: 29.215069
+  type: 'test'
+  ...
+# Subtest: checkout and verification use atomic RPC, never a browser-supplied success flag
+ok 35 - checkout and verification use atomic RPC, never a browser-supplied success flag
+  ---
+  duration_ms: 0.811234
+  type: 'test'
+  ...
+# Subtest: verification requires matching private checkout token
+ok 36 - verification requires matching private checkout token
+  ---
+  duration_ms: 0.956384
+  type: 'test'
+  ...
+1..36
+# tests 36
+# suites 0
+# pass 36
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 411.453201
